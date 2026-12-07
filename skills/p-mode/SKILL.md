@@ -6,6 +6,14 @@ mode: true
 
 # P-Mode
 
+## What matters most
+
+These three rules come before everything else in this file.
+
+- **Simplicity.** Build only what was asked. No extra fields, columns, guards or compatibility code (principle-smallest-useful-change).
+- **Small steps.** One change per commit, committed right away. One feature per branch, and small PRs (git-workflow).
+- **Simple, precise, short explanations.** Plain words, one idea at a time, an example, no overstatement (simple-terms).
+
 ## Conventions
 
 Read the matching skill before writing code, commits, PRs, or docs, in any repository.
@@ -13,6 +21,8 @@ Read the matching skill before writing code, commits, PRs, or docs, in any repos
 - Code style (code-style): Writing or reviewing code; no comments, explicit names and structure.
 - Git workflow (git-workflow): Committing, branching, pushing, or opening a PR; commit format, granularity, and sharing a branch with other agents.
 - Docs and communication (docs-and-communication): Writing docs, PR descriptions, or replies; no design docs in the repo, short answers with a recommendation.
+- Simple terms (simple-terms): Explaining, summarizing, or writing anything the owner reads; plain, precise, short words with an example.
+- Naming (naming): Naming or renaming functions, variables, types, or files; verb + object, and say what happens and for whom.
 
 ## Principles
 
@@ -25,7 +35,7 @@ Name each principle that influenced a decision and the effect it had.
 - Fix root causes (principle-fix-root-causes): Debugging, repeated symptoms, suspicious guards, or fixes that look like special cases.
 - Laziness protocol (principle-laziness-protocol): Refactoring, evaluating diff size, or being tempted to add abstractions, layers, or signal threading.
 - Minimize reader load (principle-minimize-reader-load): Code is hard to trace, layers are piling up, mutable state is broad, or a reader cannot quickly answer where a value comes from.
-- Smallest useful change (principle-smallest-useful-change): A refactor is tempting, the change grows, or a new abstraction appears.
+- Smallest useful change (principle-smallest-useful-change): Before adding a field, column, parameter, guard, wrapper, migration, or compatibility path, or when the change grows beyond the request.
 - Subtract before you add (principle-substract-before-you-add): Sequencing an addition, refactor, or rewrite; remove dead code, redundant validators, and stubs before building.
 - Make operations idempotent (principle-make-operations-idempotent): Commands, lifecycle steps, startup, processing loops, retries, crashes, or stale partial state.
 - Outcome-oriented execution (principle-outcome-oriented-outcome): Planned rewrites or migrations with explicit phase boundaries; optimize for the final verified architecture over smooth temporary compatibility.

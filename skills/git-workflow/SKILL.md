@@ -12,7 +12,6 @@ These rules apply in every repository, including ones with no linting for them.
 - Write commit messages as a single all-lowercase headline: `feat|fix|refactor|chore: summary`. Only those four types, no scope, no body. A required co-author trailer is the only extra line.
 - Branch from the default branch (`main`) unless told otherwise. Never branch from another feature branch on your own; if a stacked branch seems needed, ask first. Before creating a branch, check that the base is right.
 - Give each feature its own branch and PR. Split work along natural seams, like database, processing and endpoints, into separate PRs.
-- Before pushing, check the PR size with `git diff --stat <base>...HEAD` and `git log --oneline <base>..HEAD`. If the diff is larger than the request explains, or has more commits than expected, stop and tell the owner before pushing.
 - Add follow-up commits to the existing PR instead of opening a new one. Don't force-push a shared branch unless asked.
 - Open PRs ready for review, not as drafts. Rationale goes in the PR description, not in commits or code.
 - Work in a fresh branch, and a fresh worktree when the tool supports it. Push and open a PR when done.

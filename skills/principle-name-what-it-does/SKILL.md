@@ -1,9 +1,9 @@
 ---
-name: naming
-description: How to name functions, variables, types and files so the name says what the code does and for whom. Use whenever naming or renaming something, or reviewing names, in any language or repository.
+name: principle-name-what-it-does
+description: Apply when naming, renaming or reviewing functions, variables, types, tables or files. A name says what the code does, to what and for whom, so a call site reads without opening the definition.
 ---
 
-# Naming
+# Name what it does
 
 A name says what the code does, to what, and for whom. A reader should understand a call site without opening the definition.
 

@@ -22,7 +22,6 @@ Read the matching skill before writing code, commits, PRs, or docs, in any repos
 - Git workflow (git-workflow): Committing, branching, pushing, or opening a PR; commit format, granularity, and sharing a branch with other agents.
 - Docs and communication (docs-and-communication): Writing docs, PR descriptions, or replies; no design docs in the repo, short answers with a recommendation.
 - Simple terms (simple-terms): Explaining, summarizing, or writing anything the owner reads; plain, precise, short words with an example.
-- Naming (naming): Naming or renaming functions, variables, types, or files; verb + object, and say what happens and for whom.
 
 ## Principles
 
@@ -34,6 +33,7 @@ Name each principle that influenced a decision and the effect it had.
 - Behavior first (principle-behavior-first): Investigating a mismatch, designing a change, or proposing a new tool; establish expected behavior and state ownership before choosing a solution.
 - Fix root causes (principle-fix-root-causes): Debugging, repeated symptoms, suspicious guards, or fixes that look like special cases.
 - Laziness protocol (principle-laziness-protocol): Refactoring, evaluating diff size, or being tempted to add abstractions, layers, or signal threading.
+- Name what it does (principle-name-what-it-does): Naming, renaming, or reviewing names; verb + object, and say what happens and for whom.
 - Minimize reader load (principle-minimize-reader-load): Code is hard to trace, layers are piling up, mutable state is broad, or a reader cannot quickly answer where a value comes from.
 - Smallest useful change (principle-smallest-useful-change): Before adding a field, column, parameter, guard, wrapper, migration, or compatibility path, or when the change grows beyond the request.
 - Subtract before you add (principle-substract-before-you-add): Sequencing an addition, refactor, or rewrite; remove dead code, redundant validators, and stubs before building.

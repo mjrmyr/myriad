@@ -7,8 +7,6 @@ description: Apply when naming, renaming or reviewing functions, variables, type
 
 A name says what the code does, to what, and for whom. A reader should understand a call site without opening the definition.
 
-**Why:** names are the most frequent review correction after scope. "can't read from the name" and "doesn't describe anything" mean the reader had to open the code to understand the call.
-
 **Functions:**
 
 - Use verb + object: `createNotification`, not `create`. `countUnreadUserNotifications`, not `countUnread`.

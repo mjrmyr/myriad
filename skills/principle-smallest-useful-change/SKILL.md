@@ -7,8 +7,6 @@ description: Apply before adding a field, column, parameter, type, guard, config
 
 Build only what the request needs. Prefer the smallest change that solves the real problem. Delete or simplify before adding layers.
 
-**Why:** "Nobody asked for it" is a good reason not to add something. Unrequested columns, fields, guards and compatibility code are the most common reason a change gets rejected, and every one of them has to be found and removed in review.
-
 **Nothing extra.** Each addition needs a reason in the current request. Without one, leave it out:
 
 - No new columns, fields or metadata "for later", for debugging or for reporting nobody asked for. Reuse what exists before adding.

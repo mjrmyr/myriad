@@ -7,8 +7,6 @@ description: Explain anything in plain, precise, short words. Use whenever expla
 
 Write so that someone outside the project understands it on the first read.
 
-**Why:** the most frequent correction is "easier terms", "keep it simple", "i don't understand". An explanation the reader has to decode has failed, however correct it is.
-
 **The rules:**
 
 - Lead with the answer in one or two sentences. Add detail only if it changes what the reader does next.

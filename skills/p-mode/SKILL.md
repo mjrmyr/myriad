@@ -23,6 +23,11 @@ Read the matching skill before writing code, commits, PRs, or docs, in any repos
 - Docs and communication (docs-and-communication): Writing docs, PR descriptions, or replies; no design docs in the repo, short answers with a recommendation.
 - Simple terms (simple-terms): Explaining, summarizing, or writing anything the owner reads; plain, precise, short words with an example.
 
+## Simplicity review
+
+1. **Before editing an existing design:** State what you would build if the new requirement had been there from day one (`principle-redesign-from-first-principles`). On a revision, start from the updated request, not the previous patch.
+2. **Before committing:** Give a fresh reviewer the request and the full diff against the branch base, without your earlier rationale. Ask what would break if each new or retained route, type, guard, or compatibility path were removed (`principle-smallest-useful-change`). If no reviewer is available, check the diff yourself. Remove anything that doesn't solve a problem in the request.
+
 ## Principles
 
 Each entry describes when to apply it. Read the matching leaf skill before applying it.

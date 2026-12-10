@@ -53,6 +53,7 @@ Name each principle that influenced a decision and the effect it had.
 **Verification**
 
 - Prove it works (principle-prove-it-works): Before declaring done. Verify against the real artifact, not against a proxy.
+- Prove the path (prove-the-path): For changes across system boundaries, check each uncertain step before proving the whole outcome.
 
 **Delegation and learning**
 
